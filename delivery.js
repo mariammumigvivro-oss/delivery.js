@@ -8,8 +8,7 @@ const distanceKm = 6;
 const isMember = false;
 
 // calculation
-let deliveryFee = 3 + 0.5 * distanceKm;
-// decision
+let deliveryFee = 0;
 // decision
 if (isMember || orderTotal >= 50) {
   deliveryFee = 0;
